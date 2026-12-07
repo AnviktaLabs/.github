@@ -1,3 +1,5 @@
+![Anvikta Labs — Intelligence, built in the open.](https://raw.githubusercontent.com/AnviktaLabs/.github/main/profile/banner.png)
+
 # Anvikta Labs
 
 **Intelligence, built in the open.**
